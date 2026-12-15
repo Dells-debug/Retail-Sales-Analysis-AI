@@ -104,7 +104,7 @@ hr {
 
 @st.cache_data
 def load_data():
-    data = pd.read_csv("cleaned_sales_data.csv")
+   data = pd.read_csv(Path(__file__).resolve().parent / "cleaned_sales_data.csv")
     data["Transaction Date"] = pd.to_datetime(
         data["Transaction Date"]
     )
