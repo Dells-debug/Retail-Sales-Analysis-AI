@@ -1,11 +1,12 @@
+import streamlit as st
+import pandas as pd
+import plotly.express as px
 from data_assistant import answer_sales_question
 from business_ai import generate_business_insights
 from customer_segmentation import segment_customers
 from anomaly_detection import detect_sales_anomalies
 from ai_engine import predict_future_sales
-import streamlit as st
-import pandas as pd
-import plotly.express as px
+from pathlib import Path
 
 # ==========================================
 # PAGE CONFIGURATION
